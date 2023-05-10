@@ -23,5 +23,5 @@ If you'd like to have the full access to the DataJoint database, check out this 
 <img width="1041" alt="image" src="https://github.com/AllenNeuralDynamics/map-ephys/assets/24734299/ad38f7e8-96e8-4fd4-9e45-fcd42e9077fd">
 
 ### What's next
-We just start to working on putting the .nwb files and corresponding meta data into individual Code Ocean data assets under AIND data convention, so that these data in DataJoint can share the same downstream analyses as the new data collected on AIND rigs.
+We just start to working on packaging the .nwb files and corresponding meta data into individual Code Ocean data assets per AIND data convention, so that all data in DataJoint will share the same downstream analyses as the new data coming in soon on AIND rigs.
 
