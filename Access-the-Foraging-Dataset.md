@@ -1,4 +1,4 @@
-There are multiple ways of accessing our existing foraging dataset hosted in this DataJoint pipeline. Note that new data are still being ingested daily during this transitional period, and all methods below remain consistently updated to the most recent data (same as the visualization app https://foraging-behavior-browser.streamlit.app/).
+There are multiple ways of accessing our existing foraging dataset hosted in this DataJoint pipeline. Note that new data are still being ingested daily during this transitional period, and all methods below remain consistently updated to the most recent data (essentially all data you see here https://foraging-behavior-browser.streamlit.app/).
 
 ### From nwb files in Code Ocean
 All 3500+ foraging sessions have been exported to nwb files on an AWS bucket (see [this issue](https://github.com/AllenNeuralDynamics/map-ephys/issues/9)), which could be accessed from this Code Ocean data asset `datajoint_export_all_nwb`.
