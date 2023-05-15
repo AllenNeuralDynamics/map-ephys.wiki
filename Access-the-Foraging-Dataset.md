@@ -25,3 +25,4 @@ If you'd like to have the full access to the DataJoint database, check out this 
 ### What's next
 We just start to working on packaging the .nwb files and corresponding meta data into individual Code Ocean data assets per AIND data convention, so that all data in DataJoint will share the same downstream analyses as the new data coming in soon on AIND rigs.
 
+(the code that generates those .nwb files are [here](https://github.com/AllenNeuralDynamics/map-ephys/blob/7a06a5178cc621638d849457abb003151f7234ea/pipeline/export/nwb_foraging.py#L70))
